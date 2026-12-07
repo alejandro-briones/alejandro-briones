@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://alejandrobriones.dev">
-    <img src="https://img.shields.io/badge/Portfolio-AD2834?style=for-the-badge&logo=blazor&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/View_Live_Portfolio-58A6FF?style=for-the-badge&logo=blazor&logoColor=white" alt="View Live Portfolio" />
   </a>
   <a href="https://github.com/alejandro-briones/alejandro-briones-portfolio">
     <img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Source Code" />
@@ -51,7 +51,6 @@
   <img src="https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10" />
   <img src="https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Framework" />
   <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
-  <img src="https://img.shields.io/badge/Web_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Web Forms" />
 </p>
 
 <h3 align="center">Web & Frontend Development</h3>
@@ -87,7 +86,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/SSDT-0078D4?style=for-the-badge" alt="SQL Server Data Tools" />
   <img src="https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="IIS" />
   <img src="https://img.shields.io/badge/TFS-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="TFS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
