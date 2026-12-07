@@ -1,13 +1,13 @@
 <h1 align="center">Jose Alejandro Briones Arroyo</h1>
 
-<h3 align="center">Software Engineer | Full Stack .NET Developer | Backend-Focused</h3>
+<h3 align="center">Software Engineer | Technical Lead | Full Stack .NET Developer</h3>
 
 <p align="center">
   C# · .NET 10 · .NET Framework · ASP.NET · Blazor WebAssembly · SQL Server · T-SQL
 </p>
 
 <p align="center">
-  Building reliable enterprise software across application, service, database and reporting layers.
+  Full-stack .NET development and technical leadership for reliable and maintainable enterprise software solutions.
 </p>
 
 <p align="center">
@@ -29,12 +29,13 @@
 
 <p align="center">
   Personal developer portfolio built from scratch with <strong>Blazor WebAssembly and .NET 10</strong>,
-  showcasing my professional experience, selected projects, technical stack and software engineering background.
+  showcasing my professional experience, technical leadership, selected software projects,
+  full-stack .NET specialization and software engineering background.
 </p>
 
 <p align="center">
   <a href="https://alejandrobriones.dev">
-    <img src="https://img.shields.io/badge/View_Live_Portfolio-58A6FF?style=for-the-badge&logo=blazor&logoColor=white" alt="View Live Portfolio" />
+    <img src="https://img.shields.io/badge/View_Live_Portfolio-E96068?style=for-the-badge&logo=blazor&logoColor=white" alt="View Live Portfolio" />
   </a>
   <a href="https://github.com/alejandro-briones/alejandro-briones-portfolio">
     <img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Source Code" />
@@ -43,18 +44,17 @@
 
 <h2 align="center">Tech Stack</h2>
 
-<h3 align="center">Backend & Application</h3>
+<h3 align="center">.NET & Application Development</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10" />
   <img src="https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Framework" />
   <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
-  <img src="https://img.shields.io/badge/WCF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="WCF" />
-  <img src="https://img.shields.io/badge/SOAP-4B5563?style=for-the-badge" alt="SOAP" />
+  <img src="https://img.shields.io/badge/ASP.NET_Web_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Web Forms" />
 </p>
 
-<h3 align="center">Web & Client</h3>
+<h3 align="center">Web & Frontend Development</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blazor_WebAssembly-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor WebAssembly" />
@@ -69,21 +69,25 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
   <img src="https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
+  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
   <img src="https://img.shields.io/badge/SSRS-737373?style=for-the-badge&logo=microsoft&logoColor=white" alt="SSRS" />
   <img src="https://img.shields.io/badge/RDLC-737373?style=for-the-badge&logo=microsoft&logoColor=white" alt="RDLC" />
 </p>
 
-<h3 align="center">Data & Integration</h3>
+<h3 align="center">Services & Integration</h3>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/WCF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="WCF" />
+  <img src="https://img.shields.io/badge/SOAP-4B5563?style=for-the-badge" alt="SOAP" />
   <img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
 </p>
 
-<h3 align="center">Tools & Delivery</h3>
+<h3 align="center">Development Tools & Delivery</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/SSDT-737373?style=for-the-badge&logo=microsoft&logoColor=white" alt="SQL Server Data Tools" />
   <img src="https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="IIS" />
   <img src="https://img.shields.io/badge/TFS-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="TFS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -95,11 +99,15 @@
 <h2 align="center">Professional Focus</h2>
 
 <p align="center">
-  Enterprise Applications · Backend Development · Full Stack Development · SQL Server
+  Software Engineering · Technical Leadership · Full Stack .NET Development · Enterprise Applications
 </p>
 
 <p align="center">
-  Service Integration · Reporting · Document Workflows · Debugging · Transactional Data Integrity
+  Frontend & Backend Development · Software Design · Database Development · Systems Integration
+</p>
+
+<p align="center">
+  Complex Business Logic · Reporting · Transactional Data Integrity · Software Quality & Maintainability
 </p>
 
 <h2 align="center">GitHub Activity</h2>
@@ -107,11 +115,11 @@
 <p align="center">
   <img
     width="62%"
-    src="https://github-stats-extended.vercel.app/api?username=alejandro-briones&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=alejandro-briones&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&title_color=E96068&icon_color=E96068&ring_color=E96068"
     alt="GitHub Statistics"
   />
 </p>
 
 <p align="center">
-  <strong>C# · .NET · SQL Server · Full Stack Development · Enterprise Software</strong>
+  <strong>Software Engineering · Technical Leadership · Full Stack .NET · Enterprise Software</strong>
 </p>
